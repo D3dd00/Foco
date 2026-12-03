@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153170907560",
+    "project_id": "foco-682c9",
+    "storage_bucket": "foco-682c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153170907560:android:8a6629a0b9d90f6d5d4d9d",
+        "android_client_info": {
+          "package_name": "com.etep.foco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVT9Twh88wiiQNiEj_iPsJ-2xhxqkym94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
